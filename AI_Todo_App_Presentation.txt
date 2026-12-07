@@ -1,0 +1,51 @@
+AI Todo App — Project Overview
+
+Slide 1: Title
+AI Todo App
+Smart Productivity with AI
+
+Slide 2: Introduction
+- AI Todo App: Smart productivity tool
+- Built with React (frontend) & Express (backend)
+- Integrates Anthropic AI (Claude) for task analysis, planning, and chat
+
+Slide 3: Key Features
+- Add Task: AI analyzes and categorizes
+- AI Chat: Productivity tips and motivation
+- Day Planner: AI-generated daily schedule
+- Task List: Filter, search, sort, manage
+- Local Persistence: Browser storage
+
+Slide 4: Architecture
+- Frontend: React (Create React App)
+- Backend: Express.js, REST API, Anthropic AI SDK
+- API Endpoints:
+  - /api/analyze-task
+  - /api/plan-day
+  - /api/chat
+- Fallbacks: Smart mock responses if no AI key
+
+Slide 5: User Flow
+1. Add a Task: User enters → AI analyzes → Saved
+2. Chat: User asks → AI responds
+3. Generate Plan: User clicks → AI creates schedule
+
+Slide 6: Code Highlights
+- React Hooks: useTasks for state/persistence
+- API Layer: src/utils/api.js
+- Express Routes: Clean separation
+- UI/UX: Modern, dark, responsive, toasts
+
+Slide 7: Extensibility
+- Add authentication
+- Integrate calendar APIs
+- Enhance AI prompts
+
+Slide 8: Demo
+- Add, complete, delete tasks
+- Chat with AI
+- Generate daily plan
+
+Slide 9: Conclusion
+- AI Todo App streamlines productivity
+- Open source, ready for enhancements
